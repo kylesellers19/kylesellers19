@@ -1,16 +1,14 @@
-## Hi there 👋
+KYLE SELLERS
 
-<!--
-**kylesellers19/kylesellers19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher, writer, strategist, paramedic.
 
-Here are some ideas to get you started:
+Reading the gap between systems and people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+{analytics, forecasting, health informatics, applied AI, design research} +
+{philosophy, literary criticism, pre-hospital medicine}. 
+
+What does the evidence genuinely support, and who gets to say so?
+
+That question takes different shapes.
+
+Connect: kyle.steven.sellers@gmail.com
